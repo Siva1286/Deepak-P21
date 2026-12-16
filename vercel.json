@@ -1,0 +1,6 @@
+{
+  "name": "deepak-p",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/" }
+  ]
+}
